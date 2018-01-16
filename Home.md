@@ -6,5 +6,7 @@ How to use:
 2. Create a new queue or navigate to an existing one that you want to consume.
 3. (Optional but recommended) - Enable [long polling](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-long-polling.html) by setting the "Receive Message Wait Time". I recommend using the maximum value of 20 seconds. Doing this will cause SQS to wait up to 20 seconds on each poll request for any new messages to come in before returning an empty response. This will reduce network traffic.
 
+![Enabling Long Polling](https://user-images.githubusercontent.com/19214902/35001636-fe295990-fa9b-11e7-9965-b9fb480f66a2.PNG)
 
+4. Make note of 
 
